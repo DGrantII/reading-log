@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./resources/css/jquery.mobile-1.3.1.min.css" />
+    <link rel="stylesheet" href="./resources/css/index.css" />
+    <script type="text/javascript" src="./resources/scripts/jquery-1.8.3.min.js"></script>
+    <script type="text/javascript" src="./resources/scripts/jquery.mobile-1.3.1.min.js"></script>
+    <script type="text/javascript" src="./resources/scripts/index.js"></script>
+    <script type="text/javascript" src="./resources/scripts/newEntry.js"></script>
+
+</head>
+<body>
+    <div data-role="page">
+        <div data-role="header">
+            <a href="./menu.html" data-role="button" data-icon="bars" data-iconpos="left" data-inline="true">Menu</a>
+            <a id="btnLogout" data-role="button" data-icon="info" data-iconpos="right" data-inline="true" onclick="logout()">Logout</a>
+            <h1>New Entry</h1>
+        </div>
+        <div data-role="content">
+            <div id="frmNewEntryForm">
+                <div data-role="fieldcontain">
+                    <label for="datEntryDate">Date<span class="required">*</span>:</label>
+                    <input type="date" name="datEntryDate" id="datEntryDate" data-mini="false" value="" required />
+                </div>
+                <div data-role="fieldcontain">
+                    <label for="txtScripture">Scripture:</label>
+                    <input type="text" name="txtScripture" id="txtScripture" data-mini="false" placeholder="Scripture Passages Read" value="" />
+                </div>
+                <div data-role="fieldcontain">
+                    <label for="numHours">Hours Read/Studied<span class="required">*</span>:</label>
+                    <input type="number" name="numHours" id="numHours" data-mini="false" value="" placeholder="Hours" required />
+                </div>
+                <div data-role="fieldcontain">
+                    <label for="slcSetting">Setting<span class="required">*</span>:</label>
+                    <select name="slcSetting" id="slcSetting" data-mini="false" data-native-menu="false" required>
+                        <option>Select Reading Environment</option>
+                        <option value="Church">Church</option>
+                        <option value="Study Group">Study Group</option>
+                        <option value="Self Study">Self Study</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <br />
+                <span class="required">*Required Fields</span>
+                <br />
+                <a data-role="button" id="btnSubmitEntry" data-icon="check" data-iconpos="left" data-inline="true" tabindex="0" onclick="saveEntry()">Add</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

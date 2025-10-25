@@ -1,0 +1,17 @@
+span.required {
+    color: red;
+}
+
+li.listHeading {
+    padding-bottom: 20px;
+}
+
+canvas#chartCanvas {
+    border: 2px solid black;
+    display: block;
+    margin: 0 auto;
+}
+
+ul {
+    padding-left: 20px;
+}
